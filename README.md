@@ -36,7 +36,7 @@ A plugin update requires restarting Claude Code to take effect.
 | `vise` | [Rixmerz/vise](https://github.com/Rixmerz/vise) | Phase-gated workflows, cross-project experience memory, git snapshots |
 | `eyes` | [Rixmerz/eyes-mcp](https://github.com/Rixmerz/eyes-mcp) | Visual eyes for agents on Hyprland/Wayland: capture monitors, windows or regions inline as PNG |
 | `dwg-engine` | [Rixmerz/dwg-engine](https://github.com/Rixmerz/dwg-engine) | Generate real DWG files with no paid CAD — ezdxf + ODA File Converter in Docker |
-| `layout-inspector` | [Rixmerz/layout-inspector-mcp](https://github.com/Rixmerz/layout-inspector-mcp) | Measures **web page** layout in a headless browser: overlaps, clipping, truncation, z-index |
+| `layout-inspector` | [Rixmerz/layout-inspector](https://github.com/Rixmerz/layout-inspector) | Measures **web page** layout in a headless browser: overlaps, clipping, truncation, z-index |
 | `android-layout-inspector` | [Rixmerz/android-layout-inspector-mcp](https://github.com/Rixmerz/android-layout-inspector-mcp) | Measures a **live Android UI** over adb: overlaps, clipping, sub-48dp touch targets, occluded and unlabeled controls |
 | `rastro` | [Rixmerz/rastro](https://github.com/Rixmerz/rastro) | Browser for AI agents: minimal interactive view (~60 tokens a page), causal action-to-effect trace, investigation on demand |
 | `muscle-memory` | [Rixmerz/muscle-memory](https://github.com/Rixmerz/muscle-memory) (`plugin/`) | Records tool calls where you opted in, mines the sequences that repeat, and compiles the ones that clear the gates into hooks you approved |
