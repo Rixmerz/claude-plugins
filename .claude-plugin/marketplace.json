@@ -1,7 +1,7 @@
 {
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
   "name": "rixmerz",
-  "description": "Rixmerz Claude Code marketplace \u2014 owner namespace hosting the flowtrace, livespec, vise, mini-vise, eyes, dwg-engine, layout-inspector, android-layout-inspector, rastro, muscle-memory, angular-mcp, tasky, hide, locks, tanka, tanka-link, fresh-dev, hono-dev, gmail-reader, po-agent, hook-n-hooks and project-foresight plugins. Each plugin lives in its own repository; this repo only indexes them.",
+  "description": "Rixmerz Claude Code marketplace \u2014 owner namespace hosting the flowtrace, livespec, vise, mini-vise, eyes, dwg-engine, layout-inspector, android-layout-inspector, rastro, muscle-memory, angular-mcp, tasky, hide, locks, tanka, tanka-link, fresh-dev, hono-dev, gmail-reader, po-agent, hook-n-hooks, project-foresight and flash plugins. Each plugin lives in its own repository; this repo only indexes them.",
   "owner": {
     "name": "Juan Pablo Diaz",
     "email": "juanpablo516@gmail.com"
@@ -198,6 +198,14 @@
       "source": {
         "source": "github",
         "repo": "Rixmerz/project-foresight"
+      }
+    },
+    {
+      "name": "flash",
+      "description": "Fast Rust development: build setup (linker, profiles, sccache, Cranelift), Rust skills, an independent review command, auto-format and check-at-stop hooks, and installable project rules.",
+      "source": {
+        "source": "github",
+        "repo": "Rixmerz/flash"
       }
     }
   ]
