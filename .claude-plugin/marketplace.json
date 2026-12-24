@@ -213,7 +213,7 @@
       "description": "Critical thinking for pages and copy: plan or audit a web page so a stranger understands it, detect clich\u00e9s and AI slop, and get a blind second opinion from two reviewer subagents.",
       "source": {
         "source": "git-subdir",
-        "url": "https://github.com/Rixmerz/Critical-thinking.git",
+        "url": "https://github.com/Rixmerz/critical-thinking.git",
         "path": "plugin"
       }
     }
