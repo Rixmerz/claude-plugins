@@ -51,7 +51,7 @@ A plugin update requires restarting Claude Code to take effect.
 | `gmail-reader` | [Rixmerz/gmail-reader-mcp](https://github.com/Rixmerz/gmail-reader-mcp) | **Read-only Gmail**: sign in once by hand, then list, search and read whole conversations with their attachments headless; nothing can be sent or deleted, and marking as read is an option you turn on |
 | `project-foresight` | [Rixmerz/project-foresight](https://github.com/Rixmerz/project-foresight) | Skill that finds what a project will need before someone runs into it: latent needs, missing capabilities and risks, with techniques drawn from needs that surfaced late in real long-running projects |
 | `flash` | [Rixmerz/flash](https://github.com/Rixmerz/flash) | Fast **Rust** development: build setup, Rust skills, independent review, auto-format and check-at-stop hooks, installable rules |
-| `criticalthinking` | [Rixmerz/Critical-thinking](https://github.com/Rixmerz/Critical-thinking) (`plugin/`) | Plans and audits web pages so a stranger understands them, detects clichés and AI slop, and adds two subagents that review finished work blind |
+| `criticalthinking` | [Rixmerz/critical-thinking](https://github.com/Rixmerz/critical-thinking) (`plugin/`) | Plans and audits web pages so a stranger understands them, detects clichés and AI slop, and adds two subagents that review finished work blind |
 
 ## Why a separate repo
 
